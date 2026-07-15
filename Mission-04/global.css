@@ -1,0 +1,140 @@
+/* ==== GLOBAL CSS LIST ====
+- Page background
+- Header
+- Footer
+- Primary buttons
+- Secondary buttons */
+
+body {
+    margin: 0;
+    background-color: #E8F2F3
+}
+
+h1 {
+    font-size: 100px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+header {
+    /* padding: 10px; */
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+a[class=primary] {
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #38677E;
+  color: white;
+  margin: 20px;
+  width: 200px;
+  text-align: center;
+  border: solid black;
+}
+
+a[class=secondary] {
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    width: 200px;
+    margin: 20px;
+    text-align: center;
+    border: solid #38677E;
+}
+
+/* ==== FOOTER SECTION ==== */
+.outerSection {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    height: 220px;
+}
+
+.section1 {
+    display: flex;
+    width: 50%;
+}
+
+.section2 {
+    /* background-color: pink; */
+    width: 50%;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    /* background-color: green; */
+}
+
+p.home {
+    border: 0px;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    font-size: 40px;
+}
+
+svg {
+  width: 100px;
+  height: 100px;
+  color: white;
+}
+
+.text {
+    display: flex;
+    justify-content: space-between
+}
+
+h3.p2 {
+    display: flex;
+    justify-content: right;
+    font-size: xx-large;
+    font-weight: 300;
+    color: white;
+    text-wrap: inherit;
+    border-bottom: solid medium white;
+    background-color: green;
+}
+
+h4 {
+    color: white;
+    text-align: end;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.outerContainer {
+    display: flex;
+    margin: 0px;
+    border: 0px; 
+}
+
+.container1 {
+    display: flex;
+    /* background-color: green; */
+    width: 50%;
+    justify-content: left;
+    align-items: center;
+}
+
+.container2 {
+    display: flex;
+    /* background-color: pink; */
+    width: 50%;
+    justify-content: right;
+    align-items: center;
+}
+
+.headerP {
+    display: flex;
+    justify-content: center;
+}
+
