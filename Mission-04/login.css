@@ -1,0 +1,68 @@
+header {
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E8F2F3;
+  height: 300px;
+}
+
+.main2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #E8F2F3;
+
+}
+
+form {
+  border-radius: 5px;
+  padding: 20px;
+}
+
+input[type=text] {
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+}
+
+input[type=password] {
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+}
+
+label {
+    display: flex;
+}
+
+p.login {
+  color: #332DE3;
+  margin: 0;
+}
+
+#register {
+    margin: 0;
+}
+
+#login {
+  margin-bottom: 50px;
+  margin-top: 0;
+}
+
+svg {
+  width: 100px;
+  height: 100px;
+}
+
+#errorMessage {
+    color: red;
+    font-size: 16px;
+    margin-top: 10px;
+}

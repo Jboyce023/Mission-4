@@ -11,29 +11,35 @@
 <body>
     <!-- ==== HEADER SECTION ==== -->
      <header class="header">
-        <h1>Fixit</h1>
+        
+        <h1><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path fill="currentColor" d="m18.9 21l-5.475-5.475l2.1-2.1L21 18.9zM5.1 21L3 18.9L9.9 12l-1.7-1.7l-.7.7l-1.275-1.275v2.05l-.7.7L2.5 9.45l.7-.7h2.05L4 7.5l3.55-3.55q.5-.5 1.075-.725T9.8 3t1.175.225t1.075.725l-2.3 2.3L11 7.5l-.7.7L12 9.9l2.25-2.25q-.1-.275-.162-.575t-.063-.6q0-1.475 1.013-2.488t2.487-1.012q.375 0 .713.075t.687.225L16.45 5.75l1.8 1.8l2.475-2.475q.175.35.238.687t.062.713q0 1.475-1.012 2.488t-2.488 1.012q-.3 0-.6-.05t-.575-.175z" />
+        </svg>Fixit</h1>
         <h2 class="header">Trust // Listening // Acting</h2>
+
      </header>
 
      <!-- ==== MAIN SECTION ==== -->
-    <section>
-        <form>
-            <label for="email">Email</label>
+    <main>
+        <form id="loginForm" action="home.html">
+            <label aria-label="Email field" for="email">Email</label>
             <input type="text" id="email" name="Email">
-            </br></br></br></br></br>
-            <label for="email">Password</label>
-            <input type="text" id="email" name="Email">
-            </br></br></br>
-            <input class="primary" type="submit" value="Login">
-            </br></br></br></br>
-            <p>New to Fixit?</p>
-            <input class="secondary" type="submit" value="Register">
-        </form>
-    </section>
 
-    <!-- <footer class="footer">
-        jkjkjkj
-    </footer> -->
-        
+            </br></br></br>
+
+            <label aria-label="Password field" for="password">Password</label>
+            <input type="password" id="password" name="password">
+
+            <p id="errorMessage"></p>
+     </main>
+
+    <div class="main2">
+        <a aria-label="Login" class="primary" id="login" href="home.html">Login</a>
+        <p class="login">New to Fixit?</p>
+        <a class="secondary" id="register" href="register.html">Register</a>
+    </div>
+
+    <script src="login.js"></script>    
 </body>
 </html>

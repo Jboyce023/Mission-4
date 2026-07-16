@@ -1,0 +1,16 @@
+.image {
+    display: flex;
+    /* max-width: fit-content; */
+    justify-content: center;
+    background-color: black;
+}
+
+main {
+    display: flex;
+    background-color: #E8F2F3;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 850px;
+}
+
